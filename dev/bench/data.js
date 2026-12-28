@@ -1,6 +1,6 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1779376445688,
-  "repoUrl": "https://github.com/yamadashy/repomix",
+  "lastUpdate": 1798445418789,
+  "repoUrl": "https://github.com/Teutades/repomix",
   "entries": {
     "Repomix Performance": [
       {
@@ -5265,6 +5265,100 @@ window.BENCHMARK_DATA = {
             "range": "±23",
             "unit": "ms",
             "extra": "Median of 20 runs\nQ1: 971ms, Q3: 994ms\nAll times: 956, 963, 963, 966, 970, 971, 975, 975, 976, 978, 982, 983, 987, 991, 992, 994, 999, 1011, 1016, 1055ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "koukun0120@gmail.com",
+            "name": "Kazuki Yamada",
+            "username": "yamadashy"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "4289e3da014a1acdb22602067d03fef78b810773",
+          "message": "Merge pull request #2216 from yamadashy/yamadashy/bump-tree-sitter-wasms-0120\n\nchore(deps): Update @repomix/tree-sitter-wasms to ^0.1.20",
+          "timestamp": "2026-12-28T01:28:35+09:00",
+          "tree_id": "199f543db40c076804b2fd9cf084ed9d69b493e4",
+          "url": "https://github.com/Teutades/repomix/commit/4289e3da014a1acdb22602067d03fef78b810773"
+        },
+        "date": 1798445417922,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Repomix Pack (Linux)",
+            "value": 494,
+            "range": "±6",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 490ms, Q3: 496ms\nAll times: 481, 485, 489, 489, 489, 490, 490, 491, 492, 492, 494, 494, 495, 495, 496, 496, 497, 498, 505, 511ms\nRunner: Intel(R) Xeon(R) 6975P-C x4\nRuntime: node v26.15.1"
+          },
+          {
+            "name": "Repomix Pack --compress (Linux)",
+            "value": 1867,
+            "range": "±71",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 1832ms, Q3: 1903ms\nAll times: 1774, 1789, 1800, 1817, 1827, 1832, 1842, 1846, 1852, 1855, 1867, 1870, 1880, 1885, 1886, 1903, 1904, 1919, 1925, 2003ms\nRunner: Intel(R) Xeon(R) 6975P-C x4\nRuntime: node v26.15.1"
+          },
+          {
+            "name": "Repomix Pack --style json (Linux)",
+            "value": 510,
+            "range": "±6",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 507ms, Q3: 513ms\nAll times: 500, 504, 505, 505, 506, 507, 507, 508, 508, 509, 510, 510, 512, 512, 512, 513, 515, 516, 518, 573ms\nRunner: Intel(R) Xeon(R) 6975P-C x4\nRuntime: node v26.15.1"
+          },
+          {
+            "name": "Repomix Pack [Bun] (Linux)",
+            "value": 436,
+            "range": "±7",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 432ms, Q3: 439ms\nAll times: 427, 427, 429, 429, 431, 432, 432, 433, 433, 436, 436, 436, 436, 437, 439, 439, 441, 444, 446, 476ms\nRunner: Intel(R) Xeon(R) 6975P-C x4\nRuntime: bun 1.5.0\nBun/Node: 0.88 (Node median 494ms on the same runner)"
+          },
+          {
+            "name": "Repomix Pack --compress [Bun] (Linux)",
+            "value": 1555,
+            "range": "±33",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 1539ms, Q3: 1572ms\nAll times: 1489, 1495, 1513, 1524, 1529, 1539, 1540, 1543, 1548, 1553, 1555, 1556, 1560, 1564, 1570, 1572, 1575, 1582, 1842, 1856ms\nRunner: Intel(R) Xeon(R) 6975P-C x4\nRuntime: bun 1.5.0\nBun/Node: 0.83 (Node median 1867ms on the same runner)"
+          },
+          {
+            "name": "Repomix Pack (Windows)",
+            "value": 1082,
+            "range": "±30",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 1063ms, Q3: 1093ms\nAll times: 1056, 1058, 1061, 1062, 1063, 1063, 1068, 1069, 1070, 1073, 1082, 1082, 1084, 1087, 1089, 1093, 1094, 1110, 1168, 1210ms\nRunner: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz x4\nRuntime: node v26.15.1"
+          },
+          {
+            "name": "Repomix Pack --compress (Windows)",
+            "value": 3245,
+            "range": "±238",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 3184ms, Q3: 3422ms\nAll times: 3089, 3117, 3146, 3170, 3173, 3184, 3191, 3209, 3222, 3236, 3245, 3273, 3281, 3385, 3385, 3422, 3427, 3446, 3501, 5543ms\nRunner: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz x4\nRuntime: node v26.15.1"
+          },
+          {
+            "name": "Repomix Pack --style json (Windows)",
+            "value": 1097,
+            "range": "±36",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 1091ms, Q3: 1127ms\nAll times: 1074, 1082, 1085, 1088, 1091, 1091, 1095, 1095, 1096, 1097, 1097, 1104, 1108, 1118, 1125, 1127, 1127, 1141, 1192, 1263ms\nRunner: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz x4\nRuntime: node v26.15.1"
+          },
+          {
+            "name": "Repomix Pack [Bun] (Windows)",
+            "value": 985,
+            "range": "±22",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 979ms, Q3: 1001ms\nAll times: 956, 975, 976, 978, 979, 979, 981, 982, 983, 984, 985, 987, 988, 989, 1000, 1001, 1002, 1031, 1093, 1106ms\nRunner: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz x4\nRuntime: bun 1.5.0\nBun/Node: 0.91 (Node median 1082ms on the same runner)"
+          },
+          {
+            "name": "Repomix Pack --compress [Bun] (Windows)",
+            "value": 2639,
+            "range": "±107",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 2600ms, Q3: 2707ms\nAll times: 2567, 2568, 2569, 2586, 2592, 2600, 2600, 2606, 2610, 2634, 2639, 2646, 2685, 2695, 2704, 2707, 2712, 2721, 2754, 3272ms\nRunner: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz x4\nRuntime: bun 1.5.0\nBun/Node: 0.81 (Node median 3245ms on the same runner)"
           }
         ]
       }
